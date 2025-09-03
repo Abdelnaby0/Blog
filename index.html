@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Blog</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <main>
+      <header class="py-4 text-center textShadow">
+        <h1 class="handwriting text-danger fst-italic">My Personal Blog</h1>
+        <p class="mt-2 fst-italic f-dark">
+          <span>Sharing thoughts, one post at a time.</span>
+        </p>
+      </header>
+    </main>
+    <div id="section-1">
+      <div class="container pt-4">
+        <div class="row">
+          <!-- All -->
+          <div class="checkbox-wrapper p-0 col-lg-1 col-md-2 col-sm-3 col-6">
+            <input
+              type="radio"
+              name="category"
+              class="check"
+              id="all"
+              checked
+            />
+            <label for="all" class="label">
+              <svg width="45" height="45" viewBox="0 0 95 95">
+                <rect
+                  x="30"
+                  y="20"
+                  width="50"
+                  height="50"
+                  stroke="black"
+                  fill="none"
+                ></rect>
+                <g transform="translate(0,-952.36222)">
+                  <path
+                    d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4"
+                    stroke="black"
+                    stroke-width="3"
+                    fill="none"
+                    class="path1"
+                  ></path>
+                </g>
+              </svg>
+              <span class="f-bold">All</span>
+            </label>
+          </div>
+          <!-- Tech -->
+          <div class="checkbox-wrapper p-0 col-lg-1 col-md-2 col-sm-3 col-6">
+            <input type="radio" name="category" class="check" id="tech" />
+            <label for="tech" class="label">
+              <svg width="45" height="45" viewBox="0 0 95 95">
+                <rect
+                  x="30"
+                  y="20"
+                  width="50"
+                  height="50"
+                  stroke="black"
+                  fill="none"
+                ></rect>
+                <g transform="translate(0,-952.36222)">
+                  <path
+                    d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4"
+                    stroke="black"
+                    stroke-width="3"
+                    fill="none"
+                    class="path1"
+                  ></path>
+                </g>
+              </svg>
+              <span>Tech</span>
+            </label>
+          </div>
+
+          <!-- Travel -->
+          <div class="checkbox-wrapper p-0 col-lg-1 col-md-2 col-sm-3 col-6">
+            <input type="radio" name="category" class="check" id="travel" />
+            <label for="travel" class="label">
+              <svg width="45" height="45" viewBox="0 0 95 95">
+                <rect
+                  x="30"
+                  y="20"
+                  width="50"
+                  height="50"
+                  stroke="black"
+                  fill="none"
+                ></rect>
+                <g transform="translate(0,-952.36222)">
+                  <path
+                    d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4"
+                    stroke="black"
+                    stroke-width="3"
+                    fill="none"
+                    class="path1"
+                  ></path>
+                </g>
+              </svg>
+              <span>Travel</span>
+            </label>
+          </div>
+
+          <!-- Food -->
+          <div class="checkbox-wrapper p-0 col-lg-1 col-md-2 col-sm-3 col-6">
+            <input type="radio" name="category" class="check" id="food" />
+            <label for="food" class="label">
+              <svg width="45" height="45" viewBox="0 0 95 95">
+                <rect
+                  x="30"
+                  y="20"
+                  width="50"
+                  height="50"
+                  stroke="black"
+                  fill="none"
+                ></rect>
+                <g transform="translate(0,-952.36222)">
+                  <path
+                    d="m 56,963 c -102,122 6,9 7,9 17,-5 -66,69 -38,52 122,-77 -7,14 18,4 29,-11 45,-43 23,-4"
+                    stroke="black"
+                    stroke-width="3"
+                    fill="none"
+                    class="path1"
+                  ></path>
+                </g>
+              </svg>
+              <span>Food</span>
+            </label>
+          </div>
+          <div class="col-md-3 ms-sm-auto">
+            <form class="d-flex" role="search">
+              <input
+                class="form-control rounded-5 me-2"
+                type="search"
+                id="searchInput"
+                placeholder="Search posts..."
+                aria-label="Search"
+              />
+            </form>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="row py-5" id="container">
+          <!-- Example card with category -->
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="travel"
+          >
+            <div class="card first m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin-flipped"
+              />
+              <img
+                src="assets/imgs/Pyramids.jpg"
+                style="height: 12rem"
+                alt="..."
+              />
+              <div class="card-body card-1">
+                <h5 class="text-center text-primary m-0">
+                  Explore Pyramids of Egypt
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Travel</li>
+                </div>
+                <p class="card-text">
+                  Visiting the pyramids is always on top of my travel list...
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="tech"
+          >
+            <div class="card m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin2.png"
+                alt=""
+                class="position-absolute w-15 pin-mid"
+              />
+              <img
+                src="assets/imgs/coding1.png"
+                class="card-img-top"
+                alt="..."
+                style="height: 12rem"
+              />
+              <div class="card-body card-3">
+                <h5 class="text-center text-primary m-0">
+                  Learn Coding in 2025
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Tech</li>
+                </div>
+                <p class="card-text">
+                  This is my recommendation for anyone starting out: build a
+                  workspace that inspires you to learn, stay consistent, and
+                  grow your coding skills.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="travel"
+          >
+            <div class="card fourth m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin"
+              />
+              <img
+                src="assets/imgs/eiffel.jpg"
+                style="height: 12rem"
+                alt="..."
+              />
+              <div class="card-body card-2">
+                <h5 class="text-center text-primary m-0">
+                  Explore Eiffel Tower
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Travel</li>
+                </div>
+                <p class="card-text">
+                  Nothing compares to the charm of Paris—the Eiffel Tower is a
+                  must-see for a mix of culture, beauty, and unforgettable
+                  views.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="food"
+          >
+            <div class="card m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin2.png"
+                alt=""
+                class="position-absolute w-15 pin-mid"
+              />
+              <img
+                src="assets/imgs/pizza.jpg"
+                class="card-img-top"
+                alt="..."
+                style="height: 12rem"
+              />
+              <div class="card-body card-4">
+                <h5 class="text-center text-primary m-0">
+                  Taste Italian Pizza
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Food</li>
+                </div>
+                <p class="card-text">
+                  A slice of authentic Italian pizza is always worth it—fresh
+                  ingredients, bold flavors, and a true comfort food experience.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="travel"
+          >
+            <div class="card fourth m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin2-mid"
+              />
+              <img
+                src="assets/imgs/dubai.jpg"
+                alt="..."
+                style="height: 12rem"
+              />
+
+              <div class="card-body card-5">
+                <h5 class="text-center text-primary m-0">
+                  Dubai Marina Skyline
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Travel</li>
+                </div>
+                <p class="card-text">
+                  A serene view of Dubai Marina, showcasing modern high-rise
+                  towers.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="food"
+          >
+            <div class="card first m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin"
+              />
+              <img
+                src="assets/imgs/steak.jpg"
+                style="height: 12rem"
+                alt="..."
+              />
+              <div class="card-body card-6">
+                <h5 class="text-center text-primary m-0">Grilled Steak</h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">food</li>
+                </div>
+                <p class="card-text">
+                  A delicious plate of grilled steak served with a creamy
+                  peppercorn sauce.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="tech"
+          >
+            <div class="card fourth m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin-flipped"
+              />
+              <img
+                src="assets/imgs/Tech2.jpg"
+                style="height: 12rem"
+                alt="..."
+              />
+              <div class="card-body card-7">
+                <h5 class="text-center text-primary m-0">
+                  Monochrome Workspace
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Tech</li>
+                </div>
+                <p class="card-text">
+                  My recommendation for a focused setup—keep it simple with a
+                  laptop, a clean desk, and natural light.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="food"
+          >
+            <div class="card first m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin"
+              />
+              <img
+                src="assets/imgs/dessert.jpg"
+                style="height: 12rem"
+                alt="..."
+              />
+              <div class="card-body card-8">
+                <h5 class="text-center text-primary m-0">Berry-Topped Cake</h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">food</li>
+                </div>
+                <p class="card-text">
+                  A rich chocolate cake slice topped with fresh berries.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-10 m-auto pb-5 fade"
+            data-category="tech"
+          >
+            <div class="card second m-auto rounded-0" style="width: 18rem">
+              <img
+                src="assets/imgs/pin.png"
+                alt=""
+                class="position-absolute w-15 pin2-mid"
+              />
+              <img
+                src="assets/imgs/Tech3.jpg"
+                style="height: 12rem"
+                alt="..."
+              />
+              <div class="card-body card-9">
+                <h5 class="text-center text-primary m-0">
+                  Why Security Matters
+                </h5>
+                <div class="categ fst-italic p-0 fs-6 text-center">
+                  <li class="p-0">Tech</li>
+                </div>
+                <p class="card-text">
+                  This is my reminder for anyone building online—always
+                  prioritize security. A strong foundation starts with digital
+                  protection in place.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="text-center p-4 f-dark z-3">
+        © 2025 Copyright: My Personal Blog
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

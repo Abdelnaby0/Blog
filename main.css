@@ -1,0 +1,333 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Dancing Script", cursive;
+}
+:root {
+  --main-color: #faf7f3;
+  --sec-color: #f0e4d3;
+  --third-color: #d9a299;
+  --fourth-color: #dcc5b2;
+}
+body {
+  width: 100%;
+  height: 100%;
+  background: #f1f1f1;
+  background-image: linear-gradient(
+      90deg,
+      transparent 50px,
+      #ffb4b8 50px,
+      #ffb4b8 52px,
+      transparent 52px
+    ),
+    linear-gradient(#e1e1e1 0.1em, transparent 0.1em);
+  background-size: 100% 30px;
+}
+.w-15 {
+  width: 15% !important;
+}
+h1 {
+  color: var(--third-color) !important;
+}
+h5 {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.5rem;
+}
+span {
+  font-weight: 500;
+}
+p {
+  font-size: 0.9rem;
+  text-align: center;
+  font-size: 1rem;
+}
+.textShadow {
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+  visibility: hidden;
+  display: none;
+}
+
+.checkbox-wrapper *,
+.checkbox-wrapper ::after,
+.checkbox-wrapper ::before {
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.checkbox-wrapper {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+
+.checkbox-wrapper .label {
+  cursor: pointer;
+}
+
+.checkbox-wrapper .check {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  opacity: 0;
+}
+
+.checkbox-wrapper .label svg {
+  vertical-align: middle;
+}
+
+.checkbox-wrapper .path1 {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  transition: 0.5s stroke-dashoffset;
+  opacity: 0;
+}
+
+.checkbox-wrapper .check:checked + label svg g path {
+  stroke-dashoffset: 0;
+  opacity: 1;
+}
+.form-control:focus {
+  box-shadow: none;
+  border: 2px solid black;
+  border-color: black;
+}
+.card {
+  border: 0 !important;
+  background-color: transparent !important;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+.card:hover {
+  transform: scale(1.05) rotate(0deg);
+  transition: all 0.3s ease-in-out;
+}
+.card-1 {
+  background-color: #fcd2d6;
+}
+.card-1::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #f2275d;
+  position: absolute;
+  top: 55%;
+  left: 0;
+  right: 0;
+}
+img {
+  border-radius: 10px 10px 0px 0px !important;
+}
+.card-2 {
+  background-color: #ffffcc;
+}
+.card-2::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #ffff00d1;
+  position: absolute;
+  top: 55%;
+  left: 0;
+  right: 0;
+}
+.card-3 {
+  background-color: #a9cef5;
+}
+.card-3::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #0567cf;
+  position: absolute;
+  top: 51%;
+  left: 0;
+  right: 0;
+}
+.card-4 {
+  background-color: #e3ebc6;
+}
+.card-4::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #c8ff03;
+  position: absolute;
+  top: 55%;
+  left: 0;
+  right: 0;
+}
+.card-5 {
+  background-color: #d4f1f9;
+}
+.card-5::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #00c8ff;
+  position: absolute;
+  top: 59%;
+  left: 0;
+  right: 0;
+}
+.card-6 {
+  background-color: #d0cef3;
+}
+.card-6::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #7069ff;
+  position: absolute;
+  top: 59%;
+  left: 0;
+  right: 0;
+}
+.card-7 {
+  background-color: #fee8b9;
+}
+.card-7::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #ffd179;
+  position: absolute;
+  top: 55%;
+  left: 0;
+  right: 0;
+}
+.card-8 {
+  background-color: #ffc4c6;
+}
+.card-8::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #ff7c81;
+  position: absolute;
+  top: 59%;
+  left: 0;
+  right: 0;
+}
+.card-9 {
+  background-color: #bff7f8;
+}
+.card-9::before {
+  content: "";
+  height: 11px;
+  width: 100%;
+  background: #1bfbff;
+  position: absolute;
+  top: 51%;
+  left: 0;
+  right: 0;
+}
+.first {
+  transform: rotate(-5deg);
+}
+.second {
+  transform: rotate(4deg);
+}
+.third {
+  transform: rotate(-3deg);
+}
+.fourth {
+  transform: rotate(5deg);
+}
+.pin {
+  right: 0%;
+  top: -3%;
+}
+.pin-flipped {
+  left: 0%;
+  top: -3%;
+  transform: rotateY(180deg);
+}
+.pin-mid {
+  left: 40%;
+  top: -7%;
+}
+.pin2-mid {
+  left: 46%;
+  top: -7%;
+  transform: rotate(-10deg);
+}
+li {
+  font-size: 0.9rem !important;
+  color: red;
+}
+.handwriting {
+  font-family: "Dancing Script", cursive;
+  font-size: 2.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+  border-right: 2px solid #dc3545; /* cursor */
+  word-spacing: 20px;
+  /* Animate typing and blinking cursor */
+  animation: typing 3s steps(17, end) forwards,
+    /* 17 characters */ blink 0.75s step-end infinite;
+}
+.fade {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.fade:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.fade:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.fade:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.fade:nth-child(4) {
+  animation-delay: 0.8s;
+}
+.fade:nth-child(5) {
+  animation-delay: 1s;
+}
+.fade:nth-child(6) {
+  animation-delay: 1.2s;
+}
+.fade:nth-child(7) {
+  animation-delay: 1.4s;
+}
+.fade:nth-child(8) {
+  animation-delay: 1.6s;
+}
+.fade:nth-child(9) {
+  animation-delay: 1.8s;
+}
+
+/* Animation effect */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0ch;
+  } /* start at 0 characters */
+  to {
+    width: 12ch;
+  } /* stop after 12 characters */
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+@media screen and (max-width: 320px) {
+  .handwriting {
+    font-size: 2.5rem;
+  }
+}
